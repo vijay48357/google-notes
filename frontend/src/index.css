@@ -1,0 +1,188 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f8f9fa;
+}
+
+.navbar {
+  height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 24px;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 1000;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo {
+  color: #1a73e8;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.nav-center {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+}
+
+.nav-center input {
+  width: 600px;
+  max-width: 90%;
+  height: 42px;
+  border-radius: 8px;
+  border: none;
+  background: #f1f3f4;
+  padding: 0 16px;
+  font-size: 15px;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.profile {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #1a73e8;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+}
+
+.container {
+  display: flex;
+  margin-top: 64px;
+}
+
+
+.sidebar {
+  width: 260px;
+  padding-top: 10px;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 24px;
+  cursor: pointer;
+  border-radius: 0 25px 25px 0;
+  color: #202124;
+}
+
+.item span:last-child {
+  font-size: 15px;
+}
+
+.item:hover {
+  background: #f1f3f4;
+}
+
+.item.active {
+  background: #feefc3;
+  font-weight: 500;
+}
+
+.content {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding-top: 40px;
+}
+
+.note-box {
+  width: 600px;
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.1);
+}
+
+.note-box input {
+  width: 100%;
+  border: none;
+  outline: none;
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.note-box textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 15px;
+  min-height: 80px;
+}
+
+
+
+.note-actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12px;
+}
+
+.icons {
+  display: flex;
+  gap: 14px;
+}
+
+.icons span {
+  cursor: pointer;
+  font-size: 22px;
+  color: #5f6368;
+}
+
+.icons span:hover {
+  color: #000;
+}
+
+.note-actions button {
+  background: #feefc3;
+  border: none;
+  padding: 6px 18px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.note-actions button:hover {
+  background: #fde293;
+}
+
+@media (max-width: 900px) {
+  .sidebar {
+    width: 80px;
+  }
+
+  .item span:last-child {
+    display: none;
+  }
+
+  .nav-center input {
+    width: 90%;
+  }
+}
