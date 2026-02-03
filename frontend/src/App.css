@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+html,
+body {
+  width: 100%;
+  min-height: 100vh;
+ background-image: url(./image/google.jpeg);
+}
+
+
+.navbar {
+  height: 64px;
+  background: rgba(0, 0, 0, 0.345);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 20px;
+  border-bottom: 1px solid #140d0d;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 500;
+  margin-left: 10px;
+}
+
+
+.note-box {
+  background: #ffffff;
+  width: 500px;
+  margin: 30px auto;
+  padding: 15px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.note-box input {
+  border: none;
+  outline: none;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.note-box textarea {
+  border: none;
+  outline: none;
+  resize: none;
+  font-size: 14px;
+  min-height: 60px;
+}
+
+.note-box button {
+  align-self: flex-end;
+  border: none;
+  background: #1a73e8;
+  color: #ffffff;
+  padding: 6px 16px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.note-box button:hover {
+  background: #1558b0;
+}
+
+
+.notes {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 20px;
+  padding: 20px 40px;
+}
+
+.note-card {
+  background: #fff475;
+  padding: 15px;
+  border-radius: 10px;
+  min-height: 120px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  position: relative;
+}
+
+.note-card h4 {
+  margin-bottom: 8px;
+  font-size: 16px;
+}
+
+.note-card p {
+   font-size: 14px;
+  white-space: pre-wrap;     
+  word-wrap: break-word;     
+  overflow-wrap: break-word
+}
+
+.note-actions {
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+
+  display: flex;
+  gap: 10px;
+}
+
+.note-actions button {
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 13px;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  color: #1a73e8;
+}
+
+.edit-btn:hover {
+  color: #0b57d0;
+}
+
+.delete-btn {
+  color: #444;
+}
+
+.delete-btn:hover {
+  color: red;
+}
